@@ -9,5 +9,15 @@
     "genre": "UK Garage / Bootleg",
     "id": "departures-bootleg",
     "title": "DEPARTURES_BOOT.EXE (iki Garage Bootleg)"
+  },
+  {
+    "artist": "iki",
+    "audio": "audio/brave-shine-mashup.mp3",
+    "cover": "covers/brave-shine-mashup.jpg",
+    "date": "2026-12",
+    "downloadUrl": "",
+    "genre": "DnB / Mashup",
+    "id": "brave-shine-mashup",
+    "title": "Brave Shine × Everything You Say (iki Mashup)"
   }
 ]
