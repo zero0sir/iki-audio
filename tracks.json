@@ -19,5 +19,15 @@
     "genre": "DnB / Mashup",
     "id": "brave-shine-mashup",
     "title": "Brave Shine × Everything You Say (iki Mashup)"
+  },
+  {
+    "artist": "iki",
+    "audio": "audio/starlight-jcore-bootleg.mp3",
+    "cover": "covers/starlight-jcore-bootleg.jpg",
+    "date": "2026-12",
+    "downloadUrl": "",
+    "genre": "J-Core / Bootleg",
+    "id": "starlight-jcore-bootleg",
+    "title": "スターライト (iki J-Core Bootleg)"
   }
 ]
